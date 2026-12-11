@@ -1,0 +1,6 @@
+{
+  "name": "Save the Orders — Supply Chain Disruption & Pickup Desk",
+  "description": "Executive supply chain disruption simulator and recovery desk for Indore retail operations across Rau and Vijay Nagar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
